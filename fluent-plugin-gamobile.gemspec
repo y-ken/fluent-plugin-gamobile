@@ -18,6 +18,6 @@ Gem::Specification.new do |s|
   s.add_development_dependency "test-unit", '~> 3'
   s.add_development_dependency "appraisal"
   s.add_runtime_dependency "fluentd"
-  s.add_runtime_dependency "activesupport", '~> 7.2', '>= 7.2.3.1'
+  s.add_runtime_dependency "activesupport", '~> 8.1', '>= 8.1.4.1'
   s.add_runtime_dependency "i18n"
 end
